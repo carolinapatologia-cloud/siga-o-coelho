@@ -1,5 +1,6 @@
 import time
-import os  
+import os
+import sys
 
 GREEN = "\033[92m"
 RESET = "\033[0m"
@@ -10,12 +11,20 @@ rabbit = r"""
    / >🍃
 """
 
-text = "FOLLOW THE WHITE RABBIT"
+text = "FOLLOW THE WHITE RABBIT..."
 
-for i in range(5):
-    
-    os.system('cls' if os.name == 'nt' else 'clear')
-    
-    print(GREEN + rabbit + RESET)
-    print(GREEN + text + RESET)
-    time.sleep(0.5)
+
+def hacker_print(message, delay=0.1):
+    for letter in message:
+        sys.stdout.write(letter)
+        sys.stdout.flush()  
+        time.sleep(delay)
+    print()  
+
+
+os.system('cls' if os.name == 'nt' else 'clear')
+
+print(GREEN + rabbit + RESET)
+sys.stdout.write(GREEN)  
+hacker_print(text, 0.1)  
+sys.stdout.write(RESET)  
