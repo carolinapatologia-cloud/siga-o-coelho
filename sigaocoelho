@@ -1,0 +1,23 @@
+import os
+import time
+
+GREEN = "\033[92m"
+RESET = "\033[0m"
+
+
+rabbit = r"""
+   (\_/)
+   ( •_•)   --> 
+   / >🍃
+"""
+
+text = "FOLLOW THE WHITE RABBIT"
+
+def clear():
+    os.system('cls' if os.name == 'nt' else 'clear')
+
+for i in range(5):
+    clear()
+    print(GREEN + rabbit + RESET)
+    print(GREEN + text + RESET)
+    time.sleep(0.5)
