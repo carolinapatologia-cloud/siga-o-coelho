@@ -1,5 +1,5 @@
 import time
-import os  # Importação necessária para limpar a tela
+import os  
 
 GREEN = "\033[92m"
 RESET = "\033[0m"
@@ -13,7 +13,7 @@ rabbit = r"""
 text = "FOLLOW THE WHITE RABBIT"
 
 for i in range(5):
-    # Limpa o Prompt de Comando antes de desenhar o próximo frame
+    
     os.system('cls' if os.name == 'nt' else 'clear')
     
     print(GREEN + rabbit + RESET)
